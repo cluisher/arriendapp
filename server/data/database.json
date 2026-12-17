@@ -1,0 +1,175 @@
+{
+  "users": [
+    {
+      "id": "user_demo_owner",
+      "tenantId": "tenant_demo_1",
+      "email": "admin@arriendapp.co",
+      "name": "Carlos Mendoza",
+      "passwordHash": "f4be782494cec826898ea4950963f7fa:1819ef770114e90cc5fe9736894df13855f56ba97fa8ab2b14cc1642d413c575f43597bf5ae1bc516f48192370ab46ed9b5f4359e51a9c3271df62064e1a5b39",
+      "role": "Owner",
+      "mfaEnabled": false,
+      "failedLoginAttempts": 0,
+      "createdAt": "2026-09-06T19:00:48.210Z",
+      "updatedAt": "2026-09-06T19:00:48.210Z"
+    },
+    {
+      "id": "user_4qcqqu4",
+      "tenantId": "tenant_fg1ntor",
+      "email": "mariana@antioquia.co",
+      "name": "Mariana Herrera",
+      "passwordHash": "682424c3df399a6104f2a9011ce40d67:85990dd5913997fe1b1f690849a9ea4e3626ce1ae1e346d1b1bf9f7d044acca39760939bed30fe9372b7cc88e029fb4367afd9ff646ac4ba192cf00b42c0d0ab",
+      "role": "Owner",
+      "mfaEnabled": false,
+      "failedLoginAttempts": 0,
+      "createdAt": "2026-09-06T00:45:18.074Z",
+      "updatedAt": "2026-09-06T00:45:18.074Z"
+    },
+    {
+      "id": "user_luis_hotmail",
+      "tenantId": "tenant_datatools_superadmin",
+      "email": "luishernandezbernal@hotmail.com",
+      "name": "Luis Alexander Hernández Bernal",
+      "passwordHash": "41afab1767d7986226c48abd9884bab6:fbdc93000cf88518e949a9cd98950101a468cf5272324c6c1b08dc707824562f9857ed0af749f47b7558b14c309c0f6ae800a8b3f1a45cd382934b90a28bd41b",
+      "role": "SuperAdmin",
+      "mfaEnabled": true,
+      "failedLoginAttempts": 0,
+      "createdAt": "2026-09-06T18:26:46.577Z",
+      "updatedAt": "2026-09-06T18:26:46.578Z",
+      "resetPasswordCode": "436842",
+      "resetPasswordExpires": "2026-09-06T17:43:18.515Z",
+      "mfaSecret": "JBSWY3DPEHPK3PXP"
+    },
+    {
+      "id": "user_luis_datatools",
+      "tenantId": "tenant_datatools_superadmin",
+      "email": "luis.hernandez@datatools.com.co",
+      "name": "Luis Hernández",
+      "passwordHash": "66594b3f5c6d870d3a1beeb0ca6f63fd:6c223b0eb17f61b1c24a7f454cb914bfda9f19f0e09907cc85efc8bc63185b3cf37cbbd3e9c6747c0ced1871d00dff57fb06958db08f1fe4c3a8c4901e6d5bc4",
+      "role": "SuperAdmin",
+      "mfaEnabled": true,
+      "mfaSecret": "JBSWY3DPEHPK3PXP",
+      "failedLoginAttempts": 0,
+      "createdAt": "2026-09-06T18:20:30.613Z",
+      "updatedAt": "2026-09-06T18:20:30.613Z"
+    },
+    {
+      "id": "user_edilma_bernal",
+      "tenantId": "tenant_edilma",
+      "email": "edilma.bernal@gmail.com",
+      "name": "Edilma Bernal",
+      "passwordHash": "721de69ac54fe685eb9489ce757bee72:d408ee598ccf8b1a5124685e2051b06b9585fc3f32a7f36bea3369d4235754cf8f77348b905fcfe0ff276ae2dbcc6518dcd232a3c6daa86deb74b606ed1159ae",
+      "role": "Owner",
+      "mfaEnabled": false,
+      "failedLoginAttempts": 0,
+      "createdAt": "2026-09-06T18:20:30.635Z",
+      "updatedAt": "2026-09-06T18:20:30.635Z"
+    }
+  ],
+  "tenants": [
+    {
+      "id": "tenant_demo_1",
+      "name": "Inversiones Inmobiliarias Bogotá SAS",
+      "nitOrId": "901.458.123-4",
+      "ownerId": "user_demo_owner",
+      "createdAt": "2026-09-06T19:00:48.188Z",
+      "updatedAt": "2026-09-06T19:00:48.188Z"
+    },
+    {
+      "id": "tenant_fg1ntor",
+      "name": "Arrendamientos Antioquia SAS",
+      "nitOrId": "900.876.543-1",
+      "ownerId": "user_4qcqqu4",
+      "createdAt": "2026-09-06T00:45:18.074Z",
+      "updatedAt": "2026-09-06T00:45:18.074Z"
+    },
+    {
+      "id": "tenant_hhr7ki5",
+      "name": "Luis Hernandez",
+      "nitOrId": "No especificado",
+      "ownerId": "user_s720upm",
+      "createdAt": "2026-09-06T00:54:08.247Z",
+      "updatedAt": "2026-09-06T00:54:08.247Z"
+    },
+    {
+      "id": "tenant_datatools_superadmin",
+      "name": "Datatools SAS - SuperAdmin",
+      "nitOrId": "900.123.456-7",
+      "ownerId": "user_luis_datatools",
+      "createdAt": "2026-09-06T18:20:30.591Z",
+      "updatedAt": "2026-09-06T18:20:30.591Z"
+    },
+    {
+      "id": "tenant_edilma",
+      "name": "Inmobiliaria Edilma Bernal",
+      "nitOrId": "51.890.123-4",
+      "ownerId": "user_edilma_bernal",
+      "createdAt": "2026-09-06T18:20:30.591Z",
+      "updatedAt": "2026-09-06T18:20:30.591Z"
+    }
+  ],
+  "properties": [
+    {
+      "tenantId": "tenant_demo_1",
+      "name": "Casa",
+      "type": "Inmueble",
+      "address": "Av siempre viva 123",
+      "unitNumber": "202",
+      "occupantsCount": 4,
+      "hasSharedServices": true,
+      "adminFeeEnabled": false,
+      "status": "Disponible",
+      "id": "prop_gnktvkr",
+      "createdAt": "2026-09-05T22:32:19.223Z",
+      "updatedAt": "2026-09-05T22:32:19.223Z"
+    }
+  ],
+  "tenantContacts": [],
+  "contracts": [
+    {
+      "tenantId": "tenant_demo_1",
+      "propertyId": "prop_parqueadero_12",
+      "tenantContactId": "tenant_juan_perez",
+      "startDate": "2026-09-05",
+      "durationMonths": 12,
+      "monthlyRent": 1500000,
+      "depositAmount": 0,
+      "status": "PendienteFirma",
+      "clauses": [
+        "PRIMERA. OBJETO: El Arrendador entrega en arrendamiento el uso y goce del bien objeto del contrato, destinado a su uso conforme a la ley.",
+        "SEGUNDA. CANON DE ARRENDAMIENTO: El arrendatario pagará mensualmente la suma acordada dentro de los primeros 5 días calendario de cada periodo.",
+        "TERCERA. REAJUSTE ANUAL: Conforme a la Ley 820 de 2003 (artículo 20), el canon se incrementará anualmente según la variación del IPC del año anterior sin superar el 1% del valor comercial.",
+        "CUARTA. PROHIBICIÓN DE SUBARRIENDO: El arrendatario no podrá ceder ni subarrendar total o parcialmente el bien sin autorización previa y escrita del arrendador.",
+        "QUINTA. FUERZA PROBATORIA DE LA FIRMA ELECTRÓNICA: Conforme a la Ley 527 de 1999 y Decreto 2364 de 2012, las partes aceptan que la firma electrónica suscrita mediante código OTP, datos biométricos y hash SHA-256 constituye plena prueba entre las partes."
+      ],
+      "signatureToken": "token_mq9xmdwv",
+      "id": "contrato_xwntm0l",
+      "createdAt": "2026-09-05T22:08:11.621Z",
+      "updatedAt": "2026-09-05T22:08:11.621Z"
+    },
+    {
+      "tenantId": "tenant_demo_1",
+      "propertyId": "prop_gnktvkr",
+      "tenantContactId": "tenant_gkn8dj7",
+      "startDate": "2026-09-05",
+      "durationMonths": 12,
+      "monthlyRent": 1500000,
+      "depositAmount": 0,
+      "status": "PendienteFirma",
+      "clauses": [
+        "PRIMERA. OBJETO: El Arrendador entrega en arrendamiento el uso y goce del bien objeto del contrato, destinado a su uso conforme a la ley.",
+        "SEGUNDA. CANON DE ARRENDAMIENTO: El arrendatario pagará mensualmente la suma acordada dentro de los primeros 5 días calendario de cada periodo.",
+        "TERCERA. REAJUSTE ANUAL: Conforme a la Ley 820 de 2003 (artículo 20), el canon se incrementará anualmente según la variación del IPC del año anterior sin superar el 1% del valor comercial.",
+        "CUARTA. PROHIBICIÓN DE SUBARRIENDO: El arrendatario no podrá ceder ni subarrendar total o parcialmente el bien sin autorización previa y escrita del arrendador.",
+        "QUINTA. FUERZA PROBATORIA DE LA FIRMA ELECTRÓNICA: Conforme a la Ley 527 de 1999 y Decreto 2364 de 2012, las partes aceptan que la firma electrónica suscrita mediante código OTP, datos biométricos y hash SHA-256 constituye plena prueba entre las partes."
+      ],
+      "signatureToken": "token_nicp9c6s",
+      "id": "contrato_3wizrju",
+      "createdAt": "2026-09-05T22:34:07.879Z",
+      "updatedAt": "2026-09-05T22:34:07.879Z"
+    }
+  ],
+  "payments": [],
+  "sharedServices": [],
+  "accounting": [],
+  "auditLogs": []
+}

@@ -1,0 +1,8 @@
+name = "arriendapp"
+pages_build_output_dir = "dist"
+compatibility_date = "2024-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "arriendapp-db"
+database_id = "19aa31e4-2db0-496e-943c-f6669394fa5b"
